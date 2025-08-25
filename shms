@@ -1,0 +1,18 @@
+StructuralMonitoringUnity/
+ ├── Assets/
+ │   ├── Scenes/
+ │   │   └── MainScene.unity
+ │   ├── Scripts/
+ │   │   ├── EarthquakeSimulator.cs
+ │   │   ├── StressSensor.cs
+ │   │   └── SensorUIManager.cs
+ │   ├── Prefabs/
+ │   │   ├── Building.prefab
+ │   │   └── Sensor.prefab
+ │   └── Materials/
+ │       ├── Green.mat
+ │       ├── Yellow.mat
+ │       └── Red.mat
+ ├── ProjectSettings/
+ ├── Packages/
+ └── README.md
